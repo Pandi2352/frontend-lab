@@ -1,0 +1,4 @@
+@import "tailwindcss";
+
+/* Tailwind setting: dark: classes apply inside class="dark" (instead of the OS setting). */
+@custom-variant dark (&:where(.dark, .dark *));
