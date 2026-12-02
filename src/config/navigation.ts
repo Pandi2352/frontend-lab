@@ -293,6 +293,10 @@ export const componentSections: NavSection[] = [
 
 export const navigation: NavGroup[] = [
   {
+    label: 'Introduction',
+    items: [{ label: 'What is Frontend Lab', to: '/introduction' }],
+  },
+  {
     label: 'Roadmap',
     items: [{ label: 'Start a new project', to: '/roadmap/new-project' }],
     sections: [

@@ -15,7 +15,11 @@ export const router = createBrowserRouter([
     path: '/',
     element: <AppLayout />,
     children: [
-      { index: true, element: <Navigate to="/roadmap/new-project" replace /> },
+      { index: true, element: <Navigate to="/introduction" replace /> },
+      {
+        path: 'introduction',
+        lazy: () => import('@/features/introduction/IntroductionPage').then((m) => ({ Component: m.IntroductionPage })),
+      },
       { path: 'roadmap', element: <Navigate to="/roadmap/new-project" replace /> },
       {
         path: 'roadmap/hooks',

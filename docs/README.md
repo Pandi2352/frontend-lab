@@ -2,6 +2,8 @@
 
 Every page here is also shown in the app (Roadmap, Interview and Components menus). Back to the [project README](../README.md).
 
+Start with the [Introduction](introduction.md): every feature and why the repo is useful.
+
 ## Folders
 
 | Folder | What is in it |
